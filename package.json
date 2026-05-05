@@ -1,0 +1,15 @@
+{
+  "name": "skill-to-dollar-optimizer",
+  "version": "1.0.0",
+  "description": "API para el Skill-to-Dollar Optimizer — analiza habilidades de IA vs salario",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "csv-parse": "^5.5.3"
+  }
+}
